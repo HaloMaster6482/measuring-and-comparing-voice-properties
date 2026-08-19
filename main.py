@@ -31,4 +31,5 @@ def record_audio(label):
         frames.append(stream.read(1024, exception_on_overflow=False))
         print(".", flush=True, end="")
     print("✅ Recording stopped.")
-    
+    stream.stop_stream()
+
